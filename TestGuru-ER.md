@@ -1,1 +1,0 @@
-![](file:///home/artem/Downloads/TestGuru%20Diagram.drawio(2).svg)
